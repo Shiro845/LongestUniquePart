@@ -1,0 +1,14 @@
+C:\Users\Admin\RiderProjects\LongestUniquePart\LongestUniquePart\bin\Debug\net10.0\LongestUniquePart.exe
+C:\Users\Admin\RiderProjects\LongestUniquePart\LongestUniquePart\bin\Debug\net10.0\LongestUniquePart.deps.json
+C:\Users\Admin\RiderProjects\LongestUniquePart\LongestUniquePart\bin\Debug\net10.0\LongestUniquePart.runtimeconfig.json
+C:\Users\Admin\RiderProjects\LongestUniquePart\LongestUniquePart\bin\Debug\net10.0\LongestUniquePart.dll
+C:\Users\Admin\RiderProjects\LongestUniquePart\LongestUniquePart\bin\Debug\net10.0\LongestUniquePart.pdb
+C:\Users\Admin\RiderProjects\LongestUniquePart\LongestUniquePart\obj\Debug\net10.0\LongestUniquePart.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\RiderProjects\LongestUniquePart\LongestUniquePart\obj\Debug\net10.0\LongestUniquePart.AssemblyInfoInputs.cache
+C:\Users\Admin\RiderProjects\LongestUniquePart\LongestUniquePart\obj\Debug\net10.0\LongestUniquePart.AssemblyInfo.cs
+C:\Users\Admin\RiderProjects\LongestUniquePart\LongestUniquePart\obj\Debug\net10.0\LongestUniquePart.csproj.CoreCompileInputs.cache
+C:\Users\Admin\RiderProjects\LongestUniquePart\LongestUniquePart\obj\Debug\net10.0\LongestUniquePart.dll
+C:\Users\Admin\RiderProjects\LongestUniquePart\LongestUniquePart\obj\Debug\net10.0\refint\LongestUniquePart.dll
+C:\Users\Admin\RiderProjects\LongestUniquePart\LongestUniquePart\obj\Debug\net10.0\LongestUniquePart.pdb
+C:\Users\Admin\RiderProjects\LongestUniquePart\LongestUniquePart\obj\Debug\net10.0\LongestUniquePart.genruntimeconfig.cache
+C:\Users\Admin\RiderProjects\LongestUniquePart\LongestUniquePart\obj\Debug\net10.0\ref\LongestUniquePart.dll
